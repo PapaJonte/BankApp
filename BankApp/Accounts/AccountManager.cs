@@ -9,7 +9,6 @@ using System.Text;
 
 namespace BankApp.GustafsClasses
 {
-    /*This class is the upper class of BankAccount and SavingsAccount.*/
     internal class AccountManager
     {
         public List<BankAccount> BankAccountList = new List<BankAccount>();
